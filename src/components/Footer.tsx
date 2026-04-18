@@ -10,7 +10,7 @@ const SOCIAL_LINKS = ["Instagram", "Linkedin", "Twitter (X)"];
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-white py-16 px-6 md:px-12">
+    <footer className="relative bg-black text-white py-16 px-6 md:px-12">
       <div className="max-w-[1200px] mx-auto">
         {/* Top section */}
         <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-16 mb-16">

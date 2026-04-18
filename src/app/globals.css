@@ -7,7 +7,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-host-grotesk), "Host Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Host Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, monospace;
   --font-heading: var(--font-sans);
   --color-lime: var(--lime);
@@ -115,6 +115,7 @@
   }
   html {
     @apply font-sans;
+    position: relative;
   }
 }
 

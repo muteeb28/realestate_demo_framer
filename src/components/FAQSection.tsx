@@ -104,7 +104,7 @@ export default function FAQSection() {
   };
 
   return (
-    <section id="faq" className="py-20 px-6 md:px-12 bg-[rgb(250,250,250)]">
+    <section id="faq" className="py-20 px-6 md:px-12 bg-[rgb(250,250,250)] relative">
       <div className="max-w-[1200px] mx-auto">
         {/* Header */}
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-12 gap-8">

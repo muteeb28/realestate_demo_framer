@@ -6,7 +6,7 @@ import { SlideInLeft, SlideInRight } from "./FadeUp";
 
 export default function StrategicApproach() {
   return (
-    <section id="content" style={{ padding: "80px 48px", background: "rgb(250,250,250)" }}>
+    <section id="content" style={{ padding: "80px 48px", background: "rgb(250,250,250)", position: "relative" }}>
       <div
         style={{
           maxWidth: "1200px",

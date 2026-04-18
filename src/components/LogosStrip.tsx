@@ -17,6 +17,7 @@ export default function LogosStrip() {
       style={{
         padding: "64px 48px",
         background: "rgb(250, 250, 250)",
+        position: "relative",
       }}
     >
       <div

@@ -26,7 +26,7 @@ export default function TeamSection() {
   return (
     <section
       id="team"
-      style={{ padding: "80px 48px", background: "rgb(250, 250, 250)" }}
+      style={{ padding: "80px 48px", background: "rgb(250, 250, 250)", position: "relative" }}
     >
       <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
         {/* Header */}

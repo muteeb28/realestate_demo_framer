@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main>
+      <main className="relative">
         <HeroSection />
         <LogosStrip />
         <StatementSection />

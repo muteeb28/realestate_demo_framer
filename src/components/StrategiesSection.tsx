@@ -61,7 +61,7 @@ export default function StrategiesSection() {
     setOpenIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
 
   return (
-    <section id="services" style={{ background: "rgb(250,250,250)", padding: "80px 48px" }}>
+    <section id="services" style={{ background: "rgb(250,250,250)", padding: "80px 48px", position: "relative" }}>
       <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
         {/* Header */}
         <div

@@ -8,6 +8,7 @@ export default function StatementSection() {
       style={{
         padding: "100px 48px",
         background: "rgb(250, 250, 250)",
+        position: "relative",
       }}
     >
       <div style={{ maxWidth: "1100px", margin: "0 auto", textAlign: "center" }}>
